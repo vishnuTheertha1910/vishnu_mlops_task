@@ -94,10 +94,5 @@ container prints the final `metrics.json` contents to stdout and exits
 }
 ```
 
-## Note on `data.csv`
 
-The `data.csv` included here is a synthetically generated 10,000-row OHLCV
-dataset (deterministic, seed=7) used to validate the pipeline end-to-end.
-Replace it with the actual provided dataset before final submission if a
-different file was supplied.
 
