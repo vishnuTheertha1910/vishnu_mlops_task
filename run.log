@@ -1,0 +1,5 @@
+2026-07-04 04:22:33,240 | INFO | Job started
+2026-07-04 04:22:33,245 | INFO | Config OK: seed=42 window=5 version=v1
+2026-07-04 04:22:33,376 | INFO | Loaded 10000 rows
+2026-07-04 04:22:33,379 | WARNING | 4 row(s) dropped (incomplete window)
+2026-07-04 04:22:33,384 | INFO | Done: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 141, 'seed': 42, 'status': 'success'}
